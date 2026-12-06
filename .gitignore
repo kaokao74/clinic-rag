@@ -3,3 +3,4 @@ __pycache__/
 chrome_db/
 .env
 extracted.txt
+tables.txt
